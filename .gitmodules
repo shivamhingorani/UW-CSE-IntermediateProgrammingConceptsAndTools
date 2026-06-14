@@ -1,0 +1,15 @@
+[submodule "hw1"]
+	path = hw1
+	url = git@github.com:shivamhingorani/UW-CSE-IntermediateProgrammingConceptsAndTools-HW1.git
+[submodule "hw2"]
+	path = hw2
+	url = git@github.com:shivamhingorani/UW-CSE-IntermediateProgrammingConceptsAndTools-HW2.git
+[submodule "hw3"]
+	path = hw3
+	url = git@github.com:shivamhingorani/UW-CSE-IntermediateProgrammingConceptsAndTools-HW3.git
+[submodule "hw4"]
+	path = hw4
+	url = git@github.com:shivamhingorani/UW-CSE-IntermediateProgrammingConceptsAndTools-HW4.git
+[submodule "hw5"]
+	path = hw5
+	url = git@github.com:shivamhingorani/UW-CSE-IntermediateProgrammingConceptsAndTools-HW5.git
